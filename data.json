@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-10T19:31:10+09:00",
+  "generated_at": "2026-12-10T20:01:19+09:00",
   "weeks": 2,
   "range": {
-    "from": "2026-12-10",
-    "to": "2026-12-23"
+    "from": "2026-12-11",
+    "to": "2026-12-24"
   },
   "days_checked": 14,
   "scope": {
@@ -22,14 +22,6 @@
     "holidays_as_weekend": true
   },
   "open": [
-    {
-      "date": "2026-12-11",
-      "weekday": "金",
-      "mode": "evening",
-      "holiday": "",
-      "label": "10時限",
-      "time": "18:00～18:50"
-    },
     {
       "date": "2026-12-12",
       "weekday": "土",
@@ -61,33 +53,65 @@
       "holiday": "",
       "label": "08時限",
       "time": "15:50～16:40"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "mode": "all",
+      "holiday": "",
+      "label": "02時限",
+      "time": "09:00～09:50"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "mode": "all",
+      "holiday": "",
+      "label": "04時限",
+      "time": "11:00～11:50"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "mode": "all",
+      "holiday": "",
+      "label": "07時限",
+      "time": "14:50～15:40"
+    },
+    {
+      "date": "2026-12-13",
+      "weekday": "日",
+      "mode": "all",
+      "holiday": "",
+      "label": "08時限",
+      "time": "15:50～16:40"
     }
   ],
   "changed": [
     {
-      "date": "2026-12-12",
-      "weekday": "土",
-      "label": "03時限",
-      "time": "10:00～10:50",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "label": "02時限",
+      "time": "09:00～09:50",
       "holiday": ""
     },
     {
-      "date": "2026-12-12",
-      "weekday": "土",
+      "date": "2026-12-13",
+      "weekday": "日",
       "label": "04時限",
       "time": "11:00～11:50",
       "holiday": ""
     },
     {
-      "date": "2026-12-12",
-      "weekday": "土",
-      "label": "06時限",
-      "time": "13:50～14:40",
+      "date": "2026-12-13",
+      "weekday": "日",
+      "label": "07時限",
+      "time": "14:50～15:40",
       "holiday": ""
     },
     {
-      "date": "2026-12-12",
-      "weekday": "土",
+      "date": "2026-12-13",
+      "weekday": "日",
       "label": "08時限",
       "time": "15:50～16:40",
       "holiday": ""
