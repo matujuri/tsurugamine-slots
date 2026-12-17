@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T11:31:07+09:00",
+  "generated_at": "2026-12-17T12:01:14+09:00",
   "weeks": 2,
   "range": {
     "from": "2026-12-17",
@@ -31,14 +31,6 @@
       "time": "15:50～16:40"
     }
   ],
-  "changed": [
-    {
-      "date": "2026-12-19",
-      "weekday": "土",
-      "label": "08時限",
-      "time": "15:50～16:40",
-      "holiday": ""
-    }
-  ],
+  "changed": [],
   "booking_url": "https://tsurugamine-ds.obic7.obicnet.ne.jp/"
 }
