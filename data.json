@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-23T18:31:19+09:00",
+  "generated_at": "2026-12-23T19:01:30+09:00",
   "weeks": 2,
   "range": {
-    "from": "2026-12-23",
-    "to": "2027-01-05"
+    "from": "2026-12-24",
+    "to": "2027-01-06"
   },
   "days_checked": 14,
   "scope": {
@@ -21,7 +21,39 @@
     "evening_from": "18:00",
     "holidays_as_weekend": true
   },
-  "open": [],
-  "changed": [],
+  "open": [
+    {
+      "date": "2026-12-26",
+      "weekday": "土",
+      "mode": "all",
+      "holiday": "",
+      "label": "03時限",
+      "time": "10:00～10:50"
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "土",
+      "mode": "all",
+      "holiday": "",
+      "label": "08時限",
+      "time": "15:50～16:40"
+    }
+  ],
+  "changed": [
+    {
+      "date": "2026-12-26",
+      "weekday": "土",
+      "label": "03時限",
+      "time": "10:00～10:50",
+      "holiday": ""
+    },
+    {
+      "date": "2026-12-26",
+      "weekday": "土",
+      "label": "08時限",
+      "time": "15:50～16:40",
+      "holiday": ""
+    }
+  ],
   "booking_url": "https://tsurugamine-ds.obic7.obicnet.ne.jp/"
 }
