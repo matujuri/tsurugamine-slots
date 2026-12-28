@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:31:16+09:00",
+  "generated_at": "2026-12-28T15:01:27+09:00",
   "weeks": 2,
   "range": {
     "from": "2026-12-28",
@@ -21,7 +21,99 @@
     "evening_from": "18:00",
     "holidays_as_weekend": true
   },
-  "open": [],
-  "changed": [],
+  "open": [
+    {
+      "date": "2027-01-07",
+      "weekday": "木",
+      "mode": "evening",
+      "holiday": "",
+      "label": "11時限",
+      "time": "19:00～19:50"
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "金",
+      "mode": "evening",
+      "holiday": "",
+      "label": "10時限",
+      "time": "18:00～18:50"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "土",
+      "mode": "all",
+      "holiday": "",
+      "label": "02時限",
+      "time": "09:00～09:50"
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "土",
+      "mode": "all",
+      "holiday": "",
+      "label": "04時限",
+      "time": "11:00～11:50"
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "日",
+      "mode": "all",
+      "holiday": "",
+      "label": "04時限",
+      "time": "11:00～11:50"
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "日",
+      "mode": "all",
+      "holiday": "",
+      "label": "08時限",
+      "time": "15:50～16:40"
+    }
+  ],
+  "changed": [
+    {
+      "date": "2027-01-07",
+      "weekday": "木",
+      "label": "11時限",
+      "time": "19:00～19:50",
+      "holiday": ""
+    },
+    {
+      "date": "2027-01-08",
+      "weekday": "金",
+      "label": "10時限",
+      "time": "18:00～18:50",
+      "holiday": ""
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "土",
+      "label": "02時限",
+      "time": "09:00～09:50",
+      "holiday": ""
+    },
+    {
+      "date": "2027-01-09",
+      "weekday": "土",
+      "label": "04時限",
+      "time": "11:00～11:50",
+      "holiday": ""
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "日",
+      "label": "04時限",
+      "time": "11:00～11:50",
+      "holiday": ""
+    },
+    {
+      "date": "2027-01-10",
+      "weekday": "日",
+      "label": "08時限",
+      "time": "15:50～16:40",
+      "holiday": ""
+    }
+  ],
   "booking_url": "https://tsurugamine-ds.obic7.obicnet.ne.jp/"
 }
